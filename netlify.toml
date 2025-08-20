@@ -1,0 +1,7 @@
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+for = "/sw.js"
+  [headers.values]
+  cache-control = "no-cache"
